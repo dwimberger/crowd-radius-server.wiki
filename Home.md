@@ -15,4 +15,4 @@ An example is the use of RADIUS authentication from WLAN Access Points. Visitors
 ![Fig 2.](https://lh6.googleusercontent.com/-Dp5IKWSE3TE/T_lv4fIjXaI/AAAAAAAAASk/j0TvcDC5NwQ/s601/Usage_Example_radius.png)
 
 ## Also see
-* [Configuration](Configuration)
+* [Configuration](https://github.com/dwimberger/crowd-radius-server/wiki/Configuration)
