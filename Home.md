@@ -1,6 +1,7 @@
 # Welcome to the crowd-radius-server wiki!
 
 This package provides a stand-alone server that delegates RADIUS authentication requests to Crowd.
+Currently only PAP is supported.
 
 ![Fig 1.](https://lh3.googleusercontent.com/-OnqeIZv-RBQ/T_jGdQoB0dI/AAAAAAAAARo/lFIlbamGYkc/s506/crowd-radius-server.png)
 
